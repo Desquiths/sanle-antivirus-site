@@ -6,6 +6,10 @@ const visitorStyles = document.createElement('link');
 visitorStyles.rel = 'stylesheet';
 visitorStyles.href = 'visitor.css';
 document.head.appendChild(visitorStyles);
+const partnersStyles = document.createElement('link');
+partnersStyles.rel = 'stylesheet';
+partnersStyles.href = 'partners.css';
+document.head.appendChild(partnersStyles);
 const screenStyles = document.createElement('link');
 screenStyles.rel = 'stylesheet';
 screenStyles.href = 'screen-protection.css';
@@ -46,6 +50,14 @@ menuButton?.addEventListener('click', () => { const open = nav.classList.toggle(
 document.querySelectorAll('.desktop-nav a').forEach(link => link.addEventListener('click', () => nav.classList.remove('is-open')));
 const observer = new IntersectionObserver(entries => entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('is-visible'); }), { threshold: 0.14 });
 document.querySelectorAll('.feature-card, .plan-card, .tech-list > div').forEach((el, index) => { el.style.transitionDelay = `${(index % 3) * 80}ms`; el.classList.add('reveal'); observer.observe(el); });
+
+const partnersAnchor = document.querySelector('.trusted-strip');
+if (partnersAnchor) {
+  const partners = document.createElement('section');
+  partners.className = 'partners-strip';
+  partners.innerHTML = `<div class="section-shell partners-inner"><span class="partners-label">COMPATIBLE AVEC VOTRE UNIVERS</span><div class="partner-logos"><span class="partner microsoft"><b>▦</b>Microsoft</span><span class="partner debian"><b>◉</b>Debian</span><span class="partner macos"><b>●</b>macOS</span><span class="partner eccouncil"><b>EC</b>EC-Council</span><span class="partner windows"><b>▣</b>Windows 11</span></div></div>`;
+  partnersAnchor.before(partners);
+}
 
 const blockedThreats = document.querySelectorAll('.scan-line');
 blockedThreats.forEach(row => {
