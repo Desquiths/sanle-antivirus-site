@@ -1,0 +1,1 @@
+.visitor-badge{display:inline-flex;align-items:baseline;gap:8px;border:1px solid #2c6548;background:#10291f;padding:9px 12px;color:#dff0e1;white-space:nowrap}.visitor-badge strong{color:var(--lime);font:700 13px var(--mono)}.visitor-badge small{color:#8fa397;font:9px var(--mono)}@media(max-width:800px){.visitor-badge{width:100%;justify-content:center}}

@@ -1,0 +1,16 @@
+.button-wave{border:1px solid #b5ca38;color:var(--ink);background:var(--lime)}
+.wave-mark{width:20px;height:20px;display:inline-grid;place-items:center;border-radius:50%;background:#59c89a;color:#073c2d;font:800 11px var(--sans);letter-spacing:0}
+.payment-section{background:#e9ece3;padding:125px 0}
+.payment-layout{display:grid;grid-template-columns:1fr 440px;gap:100px;align-items:center}
+.payment-layout h2{font-size:clamp(39px,4.7vw,63px);line-height:1.02;letter-spacing:-.06em;margin:20px 0 25px}
+.payment-layout h2 i{font-weight:500;font-style:normal;color:#717975}
+.payment-layout p{color:var(--muted);line-height:1.7;max-width:430px;font-size:15px}
+.payment-card{background:var(--dark);color:#edf0e8;padding:28px;box-shadow:18px 20px 50px rgba(20,26,25,.15)}
+.payment-card-top{display:flex;align-items:center;justify-content:space-between}
+.wave-status{color:#8bf0bd;border-color:#376653}.wave-status i{background:#59c89a}
+.wave-number-label{font:9px var(--mono);color:#8d9790;margin-top:48px}
+.wave-number{font-size:34px;font-weight:800;letter-spacing:.04em;margin:10px 0 18px;color:var(--lime)}
+.copy-button{width:100%;display:flex;align-items:center;justify-content:space-between;padding:14px 16px;border:1px solid #53615a;background:#202a26;color:#fff;font:600 11px var(--sans);cursor:pointer}
+.copy-button:hover,.copy-button.copied{background:#2d3d35}.copy-feedback{min-height:23px;color:#8bf0bd;font:9px var(--mono);padding-top:9px}
+.payment-steps{border-top:1px solid #34403b;margin-top:10px;padding-top:8px}.payment-steps div{display:grid;grid-template-columns:30px 1fr;gap:10px;border-bottom:1px solid #34403b;padding:12px 0;font-size:10px;line-height:1.5;color:#a5ada4}.payment-steps b{color:var(--lime);font:9px var(--mono)}.payment-steps strong{color:#fff}.payment-note{display:block;color:#77837b;font:9px var(--mono);line-height:1.5;margin-top:18px}
+@media(max-width:800px){.payment-section{padding:90px 0}.payment-layout{grid-template-columns:1fr;gap:45px}.wave-number{font-size:29px}}
